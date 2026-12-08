@@ -1,4 +1,4 @@
-// ルールの解釈。カードの文面で決まらない所をどう読んだか（engine の card）。説明のページと HANDOFF.md に同じことを書く
+// ルールの解釈。カードの文面で決まらない所をどう読んだか（engine の card）。説明のページに出す
 export interface RuleNote {
   who: string;
   /** カードの文面 */

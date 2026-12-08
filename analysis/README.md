@@ -1,4 +1,4 @@
-# analysis（T411）
+# analysis
 
 元の Nim の reduceGraphs の値と時間を測るための補助。Web 版のテスト（`web/test/nim.test.ts`）の照合値はこれで作った。
 

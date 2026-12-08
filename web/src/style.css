@@ -1,7 +1,7 @@
 /*
- * 東方弾幕画報 解析 — sagisawa のポータル（Muratam/sagisawa の portal/shared/styles/tokens.css）と同じ夜の計器盤
+ * 東方弾幕画報 解析 — 夜の計器盤のようなダークテーマ
  * （Muratam/stegano_pixelart の web/src/style.css と同じやり方）。暗い基調・細い罫線・アクセントは水面の青 1 色。外部の CDN は使わない。
- * トークンの名前と値はポータルと同じ（使うものだけ）。色・面・線・文字はここの変数だけを使う。
+ * 色・面・線・文字はここの変数（トークン）だけを使う。
  * このアプリで足したもの: ダイスの面（象牙色の面と黒い目）と、カードの枠の色に合わせたレベルの色（--lv3〜--lv8）。
  * キャラの丸の色はデータ（src/engine/charas.ts の color。画像が無いときの代わり）。
  */
@@ -95,7 +95,7 @@ code {
   height: 16px;
 }
 
-/* ---- パネル（ポータルの .block） ---- */
+/* ---- パネル ---- */
 .panel {
   min-width: 0;
   padding: 12px 16px 16px;
@@ -122,7 +122,7 @@ code {
   color: var(--ink-soft);
 }
 
-/* ---- ボタン（ポータルの .wi-btn と送信のボタン） ---- */
+/* ---- ボタン ---- */
 .btn {
   display: inline-flex;
   align-items: center;
