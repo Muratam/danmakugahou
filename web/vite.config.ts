@@ -24,7 +24,7 @@ function charaImages(): Plugin {
 }
 
 export default defineConfig({
-  // 公開のパス（https://sagisawa.0am.jp/danmakugaho/）。nginx の設定（docker/nginx.conf）と合わせる
+  // 公開のパス（https://sagisawa.0am.jp/danmakugaho/）。配信するサーバーの設定と合わせる
   base: "/danmakugaho/",
   plugins: [vue(), charaImages()],
   build: {
