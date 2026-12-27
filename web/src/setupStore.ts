@@ -1,8 +1,8 @@
-// 画面の設定の形と、保存した値（localStorage）の読み込み。Vue や Worker に依存しない（テストから使う）
+// 画面の設定の形と、保存した値（localStorage）の読み込み。Vue や Worker に依存しない
 import { CHARA_BY_ID, LEVELS } from "./engine/charas";
 import type { Setup } from "./engine/session";
 
-/** 画面のルールはカードの文面どおり（card）だけ。engine の nim・nim2019 はテストの照合用で、画面からは選ばない */
+/** 画面のルールはカードの文面どおり（card）だけ。engine の nim・nim2019 は元の Nim と値を比べるためのもので、画面からは選ばない */
 export interface UiSetup {
   mode: "capture" | "edit";
   level: number;

@@ -1,6 +1,6 @@
 import { readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { defineConfig, type Plugin } from "vitest/config";
+import { defineConfig, type Plugin } from "vite";
 import vue from "@vitejs/plugin-vue";
 
 // public/chara/ に置いたキャラの画像（<id>.png・.webp・.jpg）の一覧を、ビルドのときに読む（無い画像を取りにいかないため）。
@@ -33,9 +33,5 @@ export default defineConfig({
   },
   worker: {
     format: "es",
-  },
-  test: {
-    include: ["test/**/*.test.ts"],
-    testTimeout: 120_000,
   },
 });
