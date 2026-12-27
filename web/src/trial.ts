@@ -1,6 +1,6 @@
-// 試行の進め方（画面に依存しない。テストから使う）。
+// 試行の進め方（画面に依存しない）。
 // 始めたときの設定（Setup）をコピーして持ち、問い合わせはいつもそのコピーで行う。画面の設定が変わったら（キーが違えば）止める。
-// 振る手順（R）は roll で振る。問い合わせは query（画面では Worker、テストでは engine を直接）。
+// 振る手順（R）は roll で振る。問い合わせは query（画面では Worker）。
 import { reactive } from "vue";
 import { CHARA_BY_ID, editScore } from "./engine/charas";
 import type { Setup, StateAnswer, StateQuery } from "./engine/session";

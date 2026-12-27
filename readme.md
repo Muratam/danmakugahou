@@ -10,15 +10,15 @@ https://sagisawa.0am.jp/danmakugaho/ （ブラウザだけで動きます）
 - 試行: ダイスを振り、確率を見ながら 1 手ずつ進める
 - 能力の表: 能力 1 つで各被写体を撮れる確率（`per.txt` と同じ形）
 
-計算は層ごとの後ろ向きの動的計画法で、近似はありません。元の Nim の BitDP では時間とメモリが足りなかったパチュリーを含む組も 0.1 秒ほどで出ます。ルールはカードの文面どおりです（文面だけでは決まらない所の読み方は画面の「説明」）。元の Nim・`per.txt` と同じ扱いは、計算が正しいことを照合するテスト（`web/test/`）にだけ使います。
+計算は層ごとの後ろ向きの動的計画法で、近似はありません。元の Nim の BitDP では時間とメモリが足りなかったパチュリーを含む組も 0.1 秒ほどで出ます。ルールはカードの文面どおりです（文面だけでは決まらない所の読み方は画面の「説明」）。元の Nim・`per.txt` と同じ扱いも計算の側にありますが、値を比べるためのもので、画面では使いません。
 カードの能力の表は [danmakugahou.js](https://github.com/Muratam/danmakugahou.js) も参考にしました。
 
 ```sh
 cd web
 npm ci
 npm run dev      # 開発用のサーバー（http://localhost:5173/danmakugaho/）
-npm test         # 全探索・元の Nim・per.txt との照合
-npm run build    # dist/
+npm run lint
+npm run build    # 型チェックと dist/ へのビルド
 ```
 
 ## 元のプログラム（Nim、2019 年）
